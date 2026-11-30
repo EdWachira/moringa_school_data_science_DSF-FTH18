@@ -1,0 +1,46 @@
+
+
+function createSavingsGoal(userID, TargetAmount,TargetDate,AmountSaved) {
+
+	retrieve userID, use the user Id to create a new savings goal with user inputs for Target amount, target date.
+	initialize the amount saved as 0.
+	Store the savingsgoal in the database with a unique goal ID.
+	return the unique goal ID
+
+
+
+}
+
+Function updatesavingsprogress(goal ID,user ID,amount saved){
+	 Retrieve savings goal from the database using the unique goal ID
+	 update total amount saved=amountsaved +depositamount/withdrwalamount
+	 update the savings goal in the database
+
+}
+
+
+Function Getsavingsgoalstatus(userID,goal ID){
+	 retrieve  the total amount saved fron the database using the Goal ID
+	 If totalamountsaved>=savingsgoal:
+	 return ,goalmet
+	 elif currentdate>targetdate:
+	 return , goalmissed
+	 else
+	 return ,inprogress(%)
+
+}
+
+Function sendsavingsgoalnotification(userID, goalID){
+
+	 give the user options for how they want to receive their notifications.
+	 1st option- send notifications based on time passed e.g daily, weekly, bi-weekly, monthly notifications
+	 2nd option - send notifications based on milestones reached e.g at 10%, 20%, 50% ......
+	 3rd option - send notifications based on how far they should be to reach their goals e.g after month 1, their progress should be at 20% to achieve the target on time
+	
+	 
+	 Compose a notification to remind the user about their goal based on their selection
+	 send notification to the user
+
+}
+
+

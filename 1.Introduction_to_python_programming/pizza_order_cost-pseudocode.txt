@@ -1,0 +1,34 @@
+#small pizza: 8
+#large pizza: 12
+# toppings: 1
+#delivery fee: 2 for the first 5miles, 1 for each additional mile
+
+
+
+
+
+prompt the customer to input the number of large pizzas
+calculate the cost for large pizzas by multiplying the user input by the cost of each large pizza($12)
+
+
+then prompt the customer to input the number of small pizzas
+calculate the cost for small pizzas by multiplying the user input by the cost of each small pizza($8)
+
+calculate the total cost for pizzas by adding the cost of large pizzas to the cost of small pizzas
+
+proceed to prompt the customer for the number of toppings they want
+calculate the cost of toppings by multiplying the customer input to the price of eachh topping($1)
+
+proceed to get the user input for the delivery distance in miles.
+if the delivery distance is greater than 5
+	delivery fee = (delivery distance - 5) * 1
+
+else
+	delivery fee = 2
+
+sum up the total cost for the entire order by adding:
+
+sumtotalcost = total cost of pizzas+ total cost of toppings + delivery fee
+
+print(f"The total cost ffor the order is {sumtotalcost}")
+
